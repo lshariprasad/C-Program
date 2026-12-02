@@ -1,0 +1,22 @@
+# Compiled C outputs
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Code::Blocks generated build directories and per-user state
+**/bin/
+**/obj/
+*.layout
+*.depend
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
