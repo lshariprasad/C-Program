@@ -65,3 +65,18 @@ int main() {
     typeText("🤖 The Machine Obeys. You Command.\n", 70);
     return 0;
 }
+
+
+## Repository organisation and execution
+
+The repository is a collection of independent C learning examples, numbered topic folders and small exercises. It does not have one root application entry point or a single build target.
+
+Choose one source file at a time, inspect its headers and input assumptions, then compile it with a C compiler suitable for that source and platform. Some examples may use Windows-specific headers or console APIs, and the repository also contains a separately labelled C++ example; those files are not guaranteed to compile unchanged on every operating system.
+
+## Contributing and verification
+
+- Keep each exercise in its existing topic folder and preserve historical examples.
+- State the compiler, version, operating system and exact command used when reporting a build result.
+- Check array bounds, input handling and file-open results when improving an example.
+- Do not claim a program was tested unless it was compiled and run.
+- Run python3 scripts/check_markdown_links.py before submitting documentation changes.
